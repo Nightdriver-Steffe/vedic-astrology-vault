@@ -1,0 +1,692 @@
+03_JYOTISHA_LIBRARY
+|____50_REMEDIAL_MEASURES
+| |____C3 - Remedial Measures Hierarchy.md
+| |____C2 - Practical Alchemy Protocol.md
+|____JYOTISHA_LIBRARY_DIRECTORY_STRUCTURE.txt
+|____20_THE_FIELD
+| |____22_BHAVAS
+| | |____Bhāva 12 – Vyaya (व्यय, vyaya).md
+| | |____Bhāva 6 - Ripu (ऋपु, ṛpu).md
+| | |____BHAVAS - CHART SPECIFIC
+| | | |____Bhāva 1 - Lagna (लग्न, lagna) 1.md
+| | | |____Bhāva 2 - Dhana (धन, dhana) 1.md
+| | |____Bhāva 2 - Dhana (धन, dhana).md
+| | |____Bhāva 7 - Yuvati (युवति, yuvati).md
+| | |____Bhāva 4 - Sukha (सुख, sukha).md
+| | |____Bhāva 9 - Dharma (धर्म, dharma).md
+| | |____Bhāva 10 - Karma (कर्म, karma).md
+| | |____Bhāva 8 - Randhra (रन्ध्र, randhra).md
+| | |____Bhāva 3 - Sahaja (सहज, sahaja).md
+| | |____Bhāva 11 - Labha (लाभ, lābha).md
+| | |____Bhāva 5 - Putra (पुत्र, putra).md
+| | |____Bhāva 1 - Lagna (लग्न, lagna).md
+| |____21_RASHIS
+| | |____Rāśi 03 - Mithuna (मिथुन, mithuna).md
+| | |____Rāśi 12 - Mīna (मीन, mīna).md
+| | |____Rāśi 02 - Vṛṣabha (वृषभ, vṛṣabha).md
+| | |____Rāśi 01 - Meṣa (मेष, meṣa).md
+| | |____Rāśi 06 - Kanyā (कन्या, kanyā).md
+| | |____Rāśi 07 - Tulā (तुला, tulā).md
+| | |____Rāśi 11 - Kumbha (कुम्भ, kumbha).md
+| | |____Rāśi 09  - Dhanuṣa (धनुष, dhanuṣa).md
+| | |____Rāśi 10 - Makara (मकर, makara).md
+| | |____Rāśi 04 - Karka (कर्क, karka).md
+| | |____Rāśi 05 - Siṃha (सिंह, siṁha).md
+| | |____Rāśi 08 - Vṛścika (वृश्चिक, vṛścika).md
+|____00_INDEX_AND_GLOSSARY
+| |____20_ENGLISH_GLOSSARY
+| | |____G6 - Bhāvas.md
+| | |____G2 - Prāṇa and the Five Vāyus.md
+| | |____G1 - Subtle Bodies.md
+| | |____G5 - Grahas.md
+| | |____G8 - Daśā and Timing TermsDaśā and Timing Terms.md
+| | |____G10 - Three-Body Terms.md
+| | |____G7 - Rāśis.md
+| | |____G3 - Nāḍī-s.md
+| | |____G9 - Energetic Processes.md
+| | |____G4 - Chakras.md
+| |____30_ENCYCLOPAEDIA
+| | |____Original E Files
+| | | |____E5 - Planetary Conditions and Avasthās.md
+| | | |____E7 - Mythological and Symbolic Sanskrit.md
+| | | |____E1 - Foundational Philosophical Vocabulary.md
+| | | |____E6 - Remedial and Ritual Sanskrit (Energetic Correction Framework).md
+| | | |____E3 - Technical Jyotiṣa Terminology and Divisional Charts.md
+| | | |____E2 - Cosmological and Temporal Sanskrit.md
+| | | |____E9 - Nakṣatra Structural Terms'.md
+| | | |____E8 - Miscellaneous Technical Sanskrit.md
+| | | |____E4 - Advanced House and Sign Concepts.md
+| | |____E Files 101225
+| | | |____Encyclopaedia Master Index (A–Z).md
+| | | |____E9 – Structural, Temporal and Interpretive Meta-Concepts.md
+| | | |____E6 – Remedial and Ritual Sanskrit (Energetic Correction Framework).md
+| | | |____E1 – Foundational Philosophical Vocabulary.md
+| | | |____E8 – Miscellaneous Technical Sanskrit.md
+| | | |____E4 – Advanced House and Sign Concepts.md
+| | | |____E7 – Mythological and Symbolic Sanskrit.md
+| | | |____E5 – Planetary Conditions and Avasthās.md
+| | | |____E3 – Technical Jyotiṣa Terminology and Divisional Charts.md
+| | | |____E2 – Cosmological and Temporal Sanskrit.md
+| |____00_MASTER_INDEX.md
+| |____90_VAULT_STANDARDS
+| | |____Capitalisation Policy (Canonical Standard).md
+| | |____VAULT MASTER STYLE SHEET (VMSS v1.0).md
+| | |____.DS_Store
+| | |____NAKSHATRA FILE STYLE GUIDE (NFSG v1.0).md
+| | |____JYOTISHA VAULT STARTUP INSTRUCTIONS (v1.0).md
+| |____10_SANSKRIT_GLOSSARY
+| | |____.DS_Store
+| | |____Encyclopaedic Appendix Index.md
+| | |____R
+| | | |____rāga (राग, rāga).md
+| | | |____Rudra (रुद्र, rudra).md
+| | | |____rajas (रजस्, rajas).md
+| | | |____rāśi-kūṭa (राशि-कूट, rāśi-kūṭa).md
+| | | |____rāśi (राशि, rāśi).md
+| | | |____Rāhu (राहु, rāhu) 2.md
+| | | |____ṛta (ऋत, ṛta).md
+| | | |____Rāhu (राहु, rāhu).md
+| | | |____rasa (रस, rasa).md
+| | | |____rāja yoga (राज योग, rāja yoga).md
+| | |____U
+| | | |____ucca (उच्च, ucca).md
+| | | |____Upaniṣad (उपनिषद्, upaniṣad).md
+| | | |____upāya (उपाय, upāya).md
+| | | |____upacaya (उपचय, upacaya).md
+| | | |____uddāśā (उद्दाशा, uddāśā).md
+| | | |____uṣā (उषा, uṣā).md
+| | | |____Upaniṣad (उपनिषद्, upaniṣad) 2.md
+| | | |____upamāna (उपमान, upamāna).md
+| | | |____udāna vāyu (उदान वायु, udāna vāyu).md
+| | |____I
+| | | |____Indrāgnī (इन्द्राग्नि, indrāgnī).md
+| | | |____indriya (इन्द्रिय, indriya).md
+| | | |____icchā (इच्छा, icchā).md
+| | | |____Indra (इन्द्र, indra).md
+| | | |____īśvara (ईश्वर, īśvara).md
+| | | |____iḍā (इडा, iḍā).md
+| | | |____īśvara praṇidhāna (ईश्वर प्रणिधान, īśvara praṇidhāna).md
+| | | |____Indra (इन्द्र, indra) 2.md
+| | | |____Indrāgnī (इन्द्राग्नि, indrāgnī) 2.md
+| | |____N
+| | | |____nivṛtti (निवृत्ति, nivṛtti).md
+| | | |____neecha bhanga (नीच भङ्ग, neecha bhanga).md
+| | | |____nīca (नीच, nīca).md
+| | | |____Nirṛti (निरृति, nirṛti) 2.md
+| | | |____nāḍī śuddhi (नाडी शुद्धि, nāḍī śuddhi).md
+| | | |____niyama (नियम, niyama).md
+| | | |____nāda (नाद, nāda).md
+| | | |____Nirṛti (निरृति, nirṛti).md
+| | | |____nāḍī (नाड़ी, nāḍī).md
+| | | |____navāṁśa (नवांश, navāṁśa).md
+| | | |____nakṣatra (नक्षत्र, nakṣatra).md
+| | |____Operational Glossary Index.md
+| | |____G
+| | | |____Guru (गुरु, guru).md
+| | | |____guṇa (गुण, guṇa).md
+| | | |____Guru (गुरु, guru) 2.md
+| | | |____gocarā (गोचार, gocarā).md
+| | | |____granthi (ग्रन्थि, granthi).md
+| | | |____gaṇḍānta (गण्डान्त, gaṇḍānta).md
+| | | |____gati (गति, gati).md
+| | | |____graha (ग्रह, graha).md
+| | |____T
+| | | |____Tvaṣṭṛ (त्वष्टृ, tvaṣṭṛ).md
+| | | |____trikoṇa (त्रिकोण, trikoṇa).md
+| | | |____ṭīkā (टीका, ṭīkā).md
+| | | |____tattva (तत्त्व, tattva).md
+| | | |____tṛṣṇā (तृष्णा, tṛṣṇā).md
+| | | |____Tvaṣṭṛ (त्वष्टृ, tvaṣṭṛ) 2.md
+| | | |____tapas (तपस्, tapas).md
+| | | |____transit.md
+| | | |____tulā (तुला, tulā).md
+| | | |____tantra (तन्त्र, tantra).md
+| | | |____tithi (तिथि, tithi).md
+| | | |____tejas (तेजस्, tejas).md
+| | | |____tamas (तमस्, tamas).md
+| | |____S
+| | | |____śrāddha (श्राद्ध, śrāddha) 2.md
+| | | |____śāstra (शास्त्र, śāstra).md
+| | | |____sambandha (सम्बन्ध, sambandha).md
+| | | |____śabda (शब्द, śabda).md
+| | | |____śukra (शुक्र, śukra).md
+| | | |____sva-rāśi (स्वराशि, sva-rāśi).md
+| | | |____samayā-bheda (समया-भेद, samayā-bheda).md
+| | | |____śiṣya (शिष्य, śiṣya).md
+| | | |____Smṛti (स्मृति, smṛti).md
+| | | |____saṃyama (संयम, saṃyama).md
+| | | |____satya (सत्य, satya).md
+| | | |____sthūla śarīra (स्थूल शरीर, sthūla śarīra).md
+| | | |____śītala (शीतल, śītala).md
+| | | |____suṣumṇā (सुषुम्णा, suṣumṇā).md
+| | | |____sākṣātkāra (साक्षात्कार, sākṣātkāra).md
+| | | |____sneha (स्नेह, sneha).md
+| | | |____śuddhi (शुद्धि, śuddhi).md
+| | | |____svādhiṣṭhāna (स्वाधिष्ठान, svādhiṣṭhāna).md
+| | | |____samāna vāyu (समान वायु, samāna vāyu).md
+| | | |____sthūla (स्थूल, sthūla).md
+| | | |____saṃvedana (संवेदन, saṃvedana).md
+| | | |____sattva (सत्त्व, sattva).md
+| | | |____śūnya (शून्य, śūnya).md
+| | | |____sūkṣma (सूक्ष्म, sūkṣma).md
+| | | |____śakti (शक्ति, śakti).md
+| | | |____sandhi (सन्धि, sandhi).md
+| | | |____svādhyāya (स्वाध्याय, svādhyāya).md
+| | | |____śaraṇa (शरण, śaraṇa).md
+| | | |____saṅkalpa (सङ्कल्प, saṅkalpa).md
+| | | |____Smṛti (स्मृति, smṛti) 2.md
+| | | |____Savitar (सवितृ, savitṛ) 2.md
+| | | |____Sūrya (सूर्य, sūrya) 2.md
+| | | |____spanda (स्पन्द, spanda).md
+| | | |____samanvaya (समन्वय, samanvaya).md
+| | | |____satya yuga (सत्य युग, satya yuga).md
+| | | |____śrāddha (श्राद्ध, śrāddha).md
+| | | |____sandarbha (सन्दर्भ, sandarbha).md
+| | | |____sādhana (साधन, sādhana).md
+| | | |____śānti (शान्ति, śānti).md
+| | | |____saṃsāra (संसार, saṃsāra).md
+| | | |____sañcita (सञ्चित, sañcita).md
+| | | |____ṣoḍaśāṃśa (षोडशांश, ṣoḍaśāṃśa).md
+| | | |____saṃskāra (संस्कार, saṃskāra).md
+| | | |____santoṣa (सन्तोष, santoṣa).md
+| | | |____sūkṣma śarīra (सूक्ष्म शरीर, sūkṣma śarīra).md
+| | | |____Śruti (श्रुति, śruti).md
+| | | |____śauca (शौच, śauca).md
+| | | |____svāmitva (स्वामित्व, svāmitva).md
+| | | |____svastha (स्वस्थ, svastha).md
+| | | |____siddhi (सिद्धि, siddhi).md
+| | | |____sthira (स्थिर, sthira).md
+| | | |____sākṣin (साक्षिन्, sākṣin).md
+| | | |____Savitar (सवितृ, savitṛ).md
+| | | |____sahasrāra (सहस्रार, sahasrāra).md
+| | | |____sat-cit-ānanda (सच्चिदानन्द, saccidānanda).md
+| | | |____Sūrya (सूर्य, sūrya).md
+| | | |____Śruti (श्रुति, śruti) 2.md
+| | | |____sūtra (सूत्र, sūtra).md
+| | | |____siṃha (सिंह, siṃha).md
+| | | |____ṣaḍbala (षड्बल, ṣaḍbala).md
+| | | |____sampradāya (संप्रदाय, sampradāya).md
+| | | |____svadharma (स्वधर्म, svadharma).md
+| | | |____samādhi (समाधि, samādhi).md
+| | |____A
+| | | |____ahorātra (अहोरात्र, ahorātra).md
+| | | |____amāvāsyā (अमावस्या, amāvāsyā).md
+| | | |____Aryaman (अर्यमन्, aryaman).md
+| | | |____ayanāṃśa (अयनांश, ayanāṃśa).md
+| | | |____apāna vāyu (अपान वायु, apāna vāyu).md
+| | | |____Ahir Budhnya (अहिर्बुध्न्य, ahirbudhnya).md
+| | | |____advaita (अद्वैत, advaita).md
+| | | |____Aja Ekapāda (अज एकपाद, aja ekapāda).md
+| | | |____ahaṃkāra (अहंकार, ahaṃkāra).md
+| | | |____anāhata (अनाहत, anāhata).md
+| | | |____Āditya (आदित्य, āditya) 2.md
+| | | |____anumāna (अनुमान, anumāna).md
+| | | |____ahiṃsā (अहिंसा, ahiṃsā).md
+| | | |____Asura (असुर, asura).md
+| | | |____anubhava (अनुभव, anubhava).md
+| | | |____abhāva (अभाव, abhāva).md
+| | | |____adhyāhāra (अध्याहार, adhyāhāra).md
+| | | |____argalā (अर्गला, argalā).md
+| | | |____Āditya (आदित्य, āditya).md
+| | | |____adhyāsa (अध्यास, adhyāsa).md
+| | | |____asteya (अस्तेय, asteya).md
+| | | |____Aja Ekapāda (अज एकपाद, aja ekapāda) 2.md
+| | | |____Asura (असुर, asura) 2.md
+| | | |____Aṣṭa Vasus (अष्ट वसु, aṣṭa vasus).md
+| | | |____ātman (आत्मन्, ātman).md
+| | | |____Avatar (अवतार, avatar) 2.md
+| | | |____anurādhā (अनुराधा, anurādhā).md
+| | | |____ānandamaya kośa (आनन्दमय कोश, ānandamaya kośa).md
+| | | |____Aṣṭa Vasus (अष्ट वसु, aṣṭa vasus) 2.md
+| | | |____antardaśā (अन्तर्दशा, antardaśā).md
+| | | |____arthāpatti (अर्थापत्ति, arthāpatti).md
+| | | |____aśvini kumāras (अश्विनी कुमार, aśvini kumāras).md
+| | | |____ākāśa (आकाश, ākāśa).md
+| | | |____agni (अग्नि, agni).md
+| | | |____antara (अन्तर, antara).md
+| | | |____astaṅgata (अस्तङ्गत, astaṅgata).md
+| | | |____adhikāra (अधिकार, adhikāra).md
+| | | |____avidyā (अविद्या, avidyā).md
+| | | |____antaḥpreraṇā (अन्तःप्रेरणा, antaḥpreraṇā).md
+| | | |____Āpas (आपस्, āpas).md
+| | | |____ābhāsa (आभास, ābhāsa).md
+| | | |____Avatar (अवतार, avatar).md
+| | | |____artha (अर्थ, artha).md
+| | | |____āyus (आयुस्, āyus).md
+| | | |____annamaya kośa (अन्नमय कोश, annamaya kośa).md
+| | | |____avarohaṇa (अवरोहण, avarohaṇa).md
+| | | |____avasthā (अवस्था, avasthā).md
+| | | |____aṣṭāṅga yoga (अष्टाङ्ग योग, aṣṭāṅga yoga).md
+| | | |____antaḥkaraṇa (अन्तःकरण, antaḥkaraṇa).md
+| | | |____aparigraha (अपरिग्रह, aparigraha).md
+| | | |____ārūḍha (आरूढ, ārūḍha).md
+| | | |____Ājñā (आज्ञा, ājñā).md
+| | | |____ārohaṇa (आरोहण, ārohaṇa).md
+| | |____O
+| | | |____ojas (ओजस्, ojas).md
+| | |____H
+| | | |____hṛdayākāśa (हृदयाकाश, hṛdayākāśa).md
+| | | |____horā (होरा, horā).md
+| | |____Glossary Index (Grouped by Domain).md
+| | |____M
+| | | |____makara (मकर, makara).md
+| | | |____muhūrta (मुहूर्त, muhūrta).md
+| | | |____mīna (मीन, mīna).md
+| | | |____mūlādhāra (मूलाधार, mūlādhāra).md
+| | | |____maṇipūra (मणिपूर, maṇipūra).md
+| | | |____mūlatrikoṇa (मूलत्रिकोण, mūlatrikoṇa).md
+| | | |____meṣa (मेष, meṣa).md
+| | | |____Mitra (मित्र, mitra).md
+| | | |____mahāyuga (महायुग, mahāyuga).md
+| | | |____mithuna (मिथुन, mithuna).md
+| | | |____Maṅgala (मंगल, maṅgala).md
+| | | |____mudita (मुदित, mudita).md
+| | | |____mālā (माला, mālā).md
+| | | |____mala (मल, mala).md
+| | | |____manas (मनस्, manas).md
+| | | |____Maṅgala (मंगल, maṅgala) 2.md
+| | | |____maraka (मारक, maraka).md
+| | | |____māyā (माया, māyā).md
+| | | |____manomaya kośa (मनोमय कोश, manomaya kośa).md
+| | | |____mahāpralaya (महाप्रलय, mahāpralaya).md
+| | | |____mahādaśā (महादशा, mahādaśā).md
+| | | |____mokṣa (मोक्ष, mokṣa).md
+| | | |____mantra (मन्त्र, mantra).md
+| | |____J
+| | | |____jñāna (ज्ञान, jñāna).md
+| | | |____japa (जप, japa).md
+| | | |____jala (जल, jala).md
+| | | |____jīva (जीव, jīva).md
+| | | |____jyotiṣa (ज्योतिष, jyotiṣa).md
+| | | |____jyeṣṭhā (ज्येष्ठा, jyeṣṭhā).md
+| | | |____jñāna yoga (ज्ञान योग, jñāna yoga).md
+| | | |____jñānendriya (ज्ञानेन्द्रिय, jñānendriya).md
+| | |____C
+| | | |____citta (चित्त, citta).md
+| | | |____Candra (चन्द्र, candra) 2.md
+| | | |____cusp (कस्प).md
+| | | |____cara (चर, cara).md
+| | | |____chakra (चक्र, chakra).md
+| | | |____chidākāśa (चिदाकाश, chidākāśa).md
+| | | |____Candra (चन्द्र, candra).md
+| | | |____cāñcala (चञ्चल, cāñcala).md
+| | |____D
+| | | |____dusthāna (दुस्थान, dusthāna).md
+| | | |____Deva (देव, deva) 2.md
+| | | |____dhanu (धनु, dhanu).md
+| | | |____dveṣa (द्वेष, dveṣa).md
+| | | |____drekkāṇa (द्रेक्काण, drekkāṇa).md
+| | | |____darśa (दर्श, darśa).md
+| | | |____duḥkha (दुःख, duḥkha).md
+| | | |____draṣṭā (द्रष्टा, draṣṭā).md
+| | | |____Deva (देव, deva).md
+| | | |____dhāraṇā (धारणा, dhāraṇā).md
+| | | |____dṛṣṭikoṇa (दृष्टिकोण, dṛṣṭikoṇa).md
+| | | |____doṣa (दोष, doṣa).md
+| | | |____dhātu (धातु, dhātu).md
+| | | |____dhaniṣṭhā (धनिष्ठा, dhaniṣṭhā).md
+| | | |____dṛśya (दृश्य, dṛśya).md
+| | | |____daśā (दशा, daśā).md
+| | | |____dhyāna (ध्यान, dhyāna).md
+| | | |____digbala (दिग्बल, digbala).md
+| | | |____dharma (धर्म, dharma).md
+| | | |____dṛṣṭi (दृष्टि, dṛṣṭi).md
+| | | |____dvi-svabhāva (द्विस्वभाव, dvi-svabhāva).md
+| | |____V
+| | | |____vāsanā (वासना, vāsanā).md
+| | | |____vṛtta (वृत्त, vṛtta).md
+| | | |____Vedānta (वेदान्त, vedānta).md
+| | | |____Veda (वेद, veda) 2.md
+| | | |____vṛścika (वृश्चिक, vṛścika).md
+| | | |____Viśvedevāḥ (विश्वेदेवाः, viśvedevāḥ) 2.md
+| | | |____vāra (वार, vāra).md
+| | | |____vṛtti (वृत्ति, vṛtti).md
+| | | |____vivṛti (विवृति, vivṛti).md
+| | | |____Viśvedevāḥ (विश्वेदेवाः, viśvedevāḥ).md
+| | | |____vyāna vāyu (व्यान वायु, vyāna vāyu).md
+| | | |____vikalpa (विकल्प, vikalpa).md
+| | | |____varga (वर्ग, varga).md
+| | | |____vijñānamaya kośa (विज्ञानमय कोश, vijñānamaya kośa).md
+| | | |____Veda (वेद, veda).md
+| | | |____vakra (वक्र, vakra).md
+| | | |____vimśottarī Daśā (विंशोत्तरी दशा, vimśottarī daśā).md
+| | | |____vāyu (वायु, vāyu).md
+| | | |____vāyu tattva (वायु तत्व, vāyu tattva).md
+| | | |____vidyā (विद्या, vidyā).md
+| | | |____Viṣṇu (विष्णु, viṣṇu) 2.md
+| | | |____viveka (विवेक, viveka).md
+| | | |____vṛṣabha (वृषभ, vṛṣabha).md
+| | | |____Viṣṇu (विष्णु, viṣṇu).md
+| | | |____Varuṇa (वरुण, varuṇa).md
+| | | |____viśuddha (विशुद्ध, viśuddha).md
+| | | |____Vedānta (वेदान्त, vedānta) 2.md
+| | | |____Varuṇa (वरुण, varuṇa) 2.md
+| | | |____vāta (वात, vāta).md
+| | | |____vīrya (वीर्य, vīrya).md
+| | | |____vairāgya (वैराग्य, vairāgya).md
+| | | |____vipāka (विपाक, vipāka).md
+| | |____E
+| | | |____ekāgratā (एकाग्रता, ekāgratā).md
+| | |____B
+| | | |____Budha (बुध, budha) 2.md
+| | | |____brahman (ब्रह्मन्, brahman).md
+| | | |____bhāṣya (भाष्य, bhāṣya).md
+| | | |____bhakti yoga (भक्ति योग, bhakti yoga).md
+| | | |____bhāva (भाव, bhāva).md
+| | | |____bhāva chalit.md
+| | | |____bādhaka (बाधक, bādhaka).md
+| | | |____buddhi (बुद्धि, buddhi).md
+| | | |____bala (बल, bala).md
+| | | |____bhāvārtha (भावार्थ, bhāvārtha).md
+| | | |____Bhaga (भग, bhaga).md
+| | | |____brahmacarya (ब्रह्मचर्य, brahmacarya).md
+| | | |____bīja (बीज, bīja).md
+| | | |____bandha (बन्ध, bandha).md
+| | | |____Budha (बुध, budha).md
+| | | |____Bhaga (भग, bhaga) 2.md
+| | | |____bhakti (भक्ति, bhakti).md
+| | | |____bhoga (भोग, bhoga).md
+| | | |____bindu (बिन्दु, bindu).md
+| | |____K
+| | | |____karuṇā (करुणा, karuṇā).md
+| | | |____kriyamāṇa (क्रियमाण, kriyamāṇa).md
+| | | |____kapha (कफ, kapha).md
+| | | |____kali yuga (कलि युग, kali yuga).md
+| | | |____kuṇḍalinī (कुण्डलिनी, kuṇḍalinī).md
+| | | |____koṇa (कोण, koṇa).md
+| | | |____kriyā (क्रिया, kriyā).md
+| | | |____kanyā (कन्या, kanyā).md
+| | | |____kendra (केन्द्र, kendra).md
+| | | |____karma (कर्म, karma).md
+| | | |____karaṇa (करण, karaṇa).md
+| | | |____kośa (कोश, kośa).md
+| | | |____kāraṇa (कारण, kāraṇa).md
+| | | |____kāraṇa śarīra (कारण शरीर, kāraṇa śarīra).md
+| | | |____karma yoga (कर्म योग, karma yoga).md
+| | | |____kāraka (कारक, kāraka).md
+| | | |____kumbha (कुम्भ, kumbha).md
+| | | |____kleśa (क्लेश, kleśa).md
+| | | |____kalpa (कल्प, kalpa).md
+| | | |____karmendriya (कर्मेन्द्रिय, karmendriya).md
+| | | |____kāla (काल, kāla).md
+| | | |____karka (कर्क, karka).md
+| | | |____kāma (काम, kāma).md
+| | |____L
+| | | |____lagna (लग्न, lagna).md
+| | |____Y
+| | | |____yuti (युति, yuti).md
+| | | |____yoga (योग, yoga).md
+| | | |____yantra (यन्त्र, yantra).md
+| | | |____yama (यम, yama).md
+| | | |____yāna vāyu (यान वायु, yāna vāyu).md
+| | | |____yuga (युग, yuga).md
+| | | |____yukti (युक्ति, yukti).md
+| | |____P
+| | | |____pratyakṣa (प्रत्यक्ष, pratyakṣa).md
+| | | |____puruṣārtha (पुरुषार्थ, puruṣārtha).md
+| | | |____pṛthvī tattva (पृथ्वी तत्व, pṛthvī tattva).md
+| | | |____puruṣa (पुरुष, puruṣa).md
+| | | |____prāṇamaya kośa (प्राणमय कोश, prāṇamaya kośa).md
+| | | |____pramāṇa (प्रमाण, pramāṇa).md
+| | | |____pravāha (प्रवाह, pravāha).md
+| | | |____Pūṣan (पूषन्, pūṣan).md
+| | | |____prabhā (प्रभा, prabhā).md
+| | | |____pitta (पित्त, pitta).md
+| | | |____piṅgalā (पिङ्गला, piṅgalā).md
+| | | |____prāṇa (प्राण, prāṇa).md
+| | | |____pakṣa (पक्ष, pakṣa).md
+| | | |____pṛthvī (पृथ्वी, pṛthvī).md
+| | | |____pūrvā bhādrapadā (पूर्वा भाद्रपदा, pūrvā bhādrapadā).md
+| | | |____Pitṛs (पितृ, pitṛs) 2.md
+| | | |____prakāśa-abhāva (प्रकाशाभाव, prakāśa-abhāva).md
+| | | |____pūrṇa (पूर्ण, pūrṇa).md
+| | | |____phala (फल, phala).md
+| | | |____pada (पद, pada).md
+| | | |____prema (प्रेम, prema).md
+| | | |____prāṇa vāyu (प्राण वायु, prāṇa vāyu).md
+| | | |____Prāṇāyāma (प्राणायाम, prāṇāyāma) 2.md
+| | | |____pūrvāṣāḍhā (पूर्वाषाढा, pūrvāṣāḍhā).md
+| | | |____prāṇa daśā (प्राण दशा, prāṇa daśā).md
+| | | |____patañjali (पतञ्जलि, patañjali).md
+| | | |____Prāṇāyāma (प्राणायाम, prāṇāyāma).md
+| | | |____pravṛtti (प्रवृत्ति, pravṛtti).md
+| | | |____prārabdha (प्रारब्ध, prārabdha).md
+| | | |____prakāra (प्रकार, prakāra).md
+| | | |____Pitṛs (पितृ, pitṛs).md
+| | | |____pada (पद, pada) 2.md
+| | | |____pañcāṅga (पञ्चाङ्ग, pañcāṅga).md
+| | | |____prakāśa (प्रकाश, prakāśa).md
+| | | |____pariṇāma (परिणाम, pariṇāma).md
+| | | |____pratyantardaśā (प्रत्यन्तर्दशा, pratyantardaśā).md
+| | | |____prakṛti (प्रकृति, prakṛti).md
+| | | |____prāṇaśakti (प्राणशक्ति, prāṇaśakti).md
+| | | |____pūrṇimā (पूर्णिमा, pūrṇimā).md
+| | | |____pralaya (प्रलय, pralaya).md
+|____.DS_Store
+|____40_TIMING_SYSTEMS
+| |____41_VIMSHOTTARI_DASHA
+| | |____90_SYSTEM_GOVERNANCE
+| | | |____Map of the Nine Mahādaśās.md
+| | | |____Mahādaśā Suite Folder Structure.md
+| | | |____Mahādaśā System Dashboard.md
+| | | |____Mahādaśā Template and Button Helper.md
+| | | |____Mahādaśā Suite Master Table of Contents.md
+| | |____10_GRAHA_CHAPTERS
+| | | |____Śani Mahādaśā.md
+| | | |____Guru Mahādaśā.md
+| | | |____Śukra Mahādaśā.md
+| | | |____Budha Mahādaśā.md
+| | | |____Sūrya Mahādaśā.md
+| | | |____Candra Mahādaśā.md
+| | | |____Rāhu Mahādaśā.md
+| | | |____Ketu Mahādaśā.md
+| | | |____Maṅgala Mahādaśā.md
+| | |____.DS_Store
+| | |____20_COMPANION_FILES
+| | | |____Mahādaśā Micro-Cycle Compendium.md
+| | | |____Mahādaśā Attentional Rhythm Compendium.md
+| | | |____Nine-Graha Comparative Matrix.md
+| | | |____Structural Template for All Future Mahādaśā Files (Canonical Blueprint).md
+| | | |____Daśā Transition Mechanics (Inter-Daśā Gateways).md
+| | | |____Canonical House-Style and Behavioural Rule Summary.md
+| | | |____Mahādaśā Suite.md
+| | | |____Relational Field Typology Across the Nine Mahādaśās.md
+| | | |____Prāṇa–Vāyu Comparative Map.md
+| | | |____Three-Body System Graha Modulation Index.md
+| | | |____Mahādaśā Framework Overview.md
+| | | |____Companion Suite Index.md
+| | |____00_GUIDES
+| | | |____C1A - Dasha Integration Guide (Chart Application).md
+| | | |____C0 - Daśā System Orientation (Plain-English Timing Primer).md
+| | | |____C1 - Dasha Integration Guide.md
+|____42_TRANSITS_GOCHARA
+| |____The 'Double Transit' & Sade Sati Timeline.md
+|____10_COSMIC_INTELLIGENCES
+| |____11_GRAHAS
+| | |____Śani (शनि, śani).md
+| | |____Śukra (शुक्र, śukra).md
+| | |____.DS_Store
+| | |____Guru (गुरु, guru).md
+| | |____Graha-Core vs Mahādaśā Comparative Table.md
+| | |____Ketu (केतु, ketu).md
+| | |____Budha (बुध, budha).md
+| | |____Rāhu (राहु, rāhu).md
+| | |____!GRAHA DEEP DIVE TABLE.md
+| | |____Sūrya (सूर्य, sūrya).md
+| | |____Candra (चन्द्र, candra).md
+| | |____Maṅgala (मङ्गल, maṅgala).md
+| |____12_NAKSHATRAS
+| | |____Nakṣatra 21 - Uttarāṣāḍhā (उत्तराषाढा, uttarāṣāḍhā).md
+| | |____Nakṣatra 04 - Rohiṇī (रोहिणी, rohiṇī).md
+| | |____Nakṣatra 15 - Svātī (स्वाति, svātī).md
+| | |____Nakṣatra 19 - Mūla (मूल, mūla).md
+| | |____Nakṣatra 18 - Jyeṣṭhā (ज्येष्ठा, jyeṣṭhā).md
+| | |____.DS_Store
+| | |____Nakṣatra 20 - Pūrvāṣāḍhā (पूर्वाषाढा, pūrvāṣāḍhā).md
+| | |____Nakṣatra 03 - Kr̥ttikā (कृत्तिका, kr̥ttikā).md
+| | |____Nakṣatra 07 - Punarvasu (पुनर्वसु, punarvasu).md
+| | |____Nakṣatra 11 - Pūrvā Phalgunī (पूर्वा फल्गुनी, pūrvā phalgunī).md
+| | |____Nakṣatra 24 - Śatabhiṣaj (शतभिषज्, śatabhiṣaj).md
+| | |____Nakṣatra 16 - Viśākhā (विशाखा, viśākhā).md
+| | |____Nakṣatra 17 - Anurādhā (अनुराधा, anurādhā).md
+| | |____Nakṣatra 27 - Revatī (रेवती, revatī).md
+| | |____Nakṣatra 25 - Pūrvā Bhādrapadā (पूर्वा भाद्रपदा, pūrvā bhādrapadā).md
+| | |____Nakṣatra 13 - Hasta (हस्त, hasta).md
+| | |____Nakṣatra 12 - Uttarā Phalgunī (उत्तरा फल्गुनी, uttarā phalgunī).md
+| | |____Nakṣatra 14 - Citrā (चित्रा, citrā).md
+| | |____Nakṣatra 09 - Āśleṣā (आश्लेषा, āśleṣā).md
+| | |____Nakṣatra 01 - Aśvinī (अश्विनी, aśvinī).md
+| | |____Nakṣatra 02 - Bharaṇī (भरणी, bharaṇī).md
+| | |____Nakṣatra 22 - Śravaṇa (श्रवण, śravaṇa).md
+| | |____Nakṣatra 10 - Maghā (मघा, maghā).md
+| | |____Nakṣatra 08 - Puṣya (पुष्य, puṣya).md
+| | |____Nakṣatra 26 - Uttarā Bhādrapadā (उत्तरा भाद्रपदा, uttarā bhādrapadā).md
+| | |____Nakṣatra 05 - Mr̥gaśirā (मृगशिरा, mr̥gaśirā).md
+| | |____Nakṣatra 06 - Ārdrā (आर्द्रा, ārdrā).md
+| | |____Nakṣatra 23 - Dhaniṣṭhā (धनिष्ठा, dhaniṣṭhā).md
+|____.obsidian
+| |____snippets
+| | |____jyotisha-rainbow-explorer.css
+| | |____stephen-custom-style.css
+| | |____Colored Folders.css
+| | |____title-alignment-fix.css
+| | |____jyotisha-file-explorer.css
+| |____workspace.json
+| |____.DS_Store
+| |____app.json
+| |____plugins
+| | |____obsidian-icon-folder
+| | | |____styles.css
+| | | |____data.json
+| | | |____main.js
+| | | |____manifest.json
+| | |____calendar
+| | | |____data.json
+| | | |____main.js
+| | | |____manifest.json
+| | |____dataview
+| | | |____styles.css
+| | | |____main.js
+| | | |____manifest.json
+| | |____table-editor-obsidian
+| | | |____styles.css
+| | | |____data.json
+| | | |____main.js
+| | | |____manifest.json
+| | |____obsidian-style-settings
+| | | |____styles.css
+| | | |____data.json
+| | | |____main.js
+| | | |____manifest.json
+| | |____obsidian-excalidraw-plugin
+| | | |____styles.css
+| | | |____data.json
+| | | |____main.js
+| | | |____manifest.json
+| | |____obsidian-minimal-settings
+| | | |____data.json
+| | | |____main.js
+| | | |____manifest.json
+| | |____templater-obsidian
+| | | |____styles.css
+| | | |____main.js
+| | | |____manifest.json
+| |____core-plugins.json
+| |____templates.json
+| |____workspace-mobile.json
+| |____icons
+| |____community-plugins.json
+| |____graph.json
+| |____appearance.json
+| |____themes
+| | |____.DS_Store
+| | |____Minimal
+| | | |____theme.css
+| | | |____manifest.json
+| | |____AnuPpuccin
+| | | |____theme.css
+| | | |____manifest.json
+|____99_ASSETS
+| |____DIAGRAMS
+|____05_INTRODUCTION_AND_GUIDES
+| |____A5 - The Grahas as Cosmic Intelligences (Metaphysical Treatise).md
+| |____A1 - The Three-Body System.md
+| |____A4 - Nādī & Kuṇḍalinī Flow (Bottom-Up Version).md
+| |____00-Guides
+| | |____THE CANONICAL VEDIC SYSTEM FOR GRAHA IDENTIFICATION.md
+| | |____JYOTISHA EXPLAINED - A Plain English Guide.md
+| | |____.DS_Store
+| | |____GRAHA DEEP-DIVE TABLE.md
+| | |____HOUSE SYSTEMS - Rasi and Bhava Explained.md
+| | |____GRAHA VAULT PROCESSING GUIDE.md
+| | |____HOW TO READ YOUR CHART - A Practical Guide.md
+| | |____PLANETARY LORDSHIPS - Understanding Who Rules What.md
+| | |____THE DASHA SYSTEM - Understanding Planetary Periods.md
+| | |____THE GRAHAS OF VEDIC ASTROLOGY.md
+| | |____WHAT SERVICE ACTUALLY MEANS - 6th Bhava Decoded.md
+| | |____THE JYOTISHA SYSTEM - Visual Architecture.md
+| |____A6 - The Canonical Vedic System for Graha Identification.md
+| |____A3 - Nadi & Kundalini Flow (Top-Down Version).md
+| |____01_PERSONAL_FOUNDATIONS
+| | |____4. THE SUPPORT & DHARMA STRUCTURE.md
+| | |____9. CLOSING SYNTHESIS.md
+| | |____1. THE METAPHYSICAL FRAMEWORK.md
+| | |____5. THE ORIGIN STORY.md
+| | |____2. THE CORE ARCHITECTURE.md
+| | |____7. THE TIMELINE.md
+| | |____8. APPLICATION & PRACTICE.md
+| | |____10. QUICK REFERENCE.md
+| | |____3. THE OPERATING SYSTEM.md
+| | |____6. SOCIAL & PROFESSIONAL DYNAMICS.md
+| |____A2 - Chakra Roadmap - Three Bodies (Top-Down Flow).md
+|____30_THE_MECHANICS
+| |____35_TANTRA_INTEGRATIONS
+| | |____Cakra-Graha Correspondence (चक्र-ग्रह सम्बन्ध).md
+| |____00_MECHANICS_THEORY
+| | |____.DS_Store
+| | |____B3 - Ashtakavarga & Bhava Chalit Mechanics.md
+| | |____B1 - Prana Flow Diagnostic Engine.md
+| | |____B4_LORDSHIP_SYSTEM
+| | | |____Planetary Lordships — The Sovereignty Framework of Jyotiṣa.md
+| | | |____Planetary Lordships — Appendix F — Sample Lordship Interpretation (Your Chart).md
+| | | |____Planetary Lordships — Appendix A — The Logic of Exaltation and Debility.md
+| | | |____Planetary Lordships — Appendix E — Bhāva Lord Quick Reference.md
+| | | |____Planetary Lordships — Appendix B — The Depositor Web.md
+| | | |____Planetary Lordships — Appendix C — Sovereignty Chains of the Grahas.md
+| | | |____Planetary Lordships — Appendix G — Diagram Prompts.md
+| | | |____Planetary Lordships — Appendix D — Functional Benefics and Malefics (By Langa Logic).md
+| | |____B2 - Blockage Diagnostic System.md
+| |____31_VARGAS
+| | |____D60 - Ṣaṣṭyaṁśa (षष्ट्यंश, ṣaṣṭyaṁśa).md
+| | |____D9 - Navāṁśa (नवांश, navāṁśa).md
+| | |____D2 - Horā (होरा, horā).md
+| | |____D10 - Daśāṁśa (दशांश, daśāṁśa).md
+| |____34_YOGAS
+| | |____z-Template.md
+| | |____.DS_Store
+| | |____Yogas - chart specific integration
+| | | |____Template.md
+| | | |____Template 1.md
+| | | |____Parivartana Yoga - Chart-Specific Interpretation (Leo Lagna).md
+| | | |____Neecha Bhanga Rāja Yoga - Chart-Specific Interpretation (Leo Lagna).md
+| | |____The Graha-Saṃyoga Yogas
+| | | |____Adhi Yoga (अधि योग, adhi yoga).md
+| | | |____Gajakeśarī Yoga (गजकेसरी योग).md
+| | | |____Chandra-Maṅgala Yoga (चन्द्रमङ्गल योग).md
+| | |____The Specialised Yogas
+| | | |____Saraswati Yoga (सरस्वती योग, sarasvatī yoga).md
+| | |____The Architectonic Yogas
+| | | |____Parivartana Yoga (परिवर्तन योग, parivartana yoga).md
+| | | |____Neecha Bhanga Raja Yoga (नीचभङ्गराजयोग, nīcabhanga rājayoga).md
+| | | |____Dhana Yoga (धन योग).md
+| | | |____Dharma-Karma Adhipati Yoga (धर्मकर्माधिपति योग).md
+| | |____Sasa Yoga (शश योग, śaśa yoga) v 2.md
+| | |____Yoga Activation Framework (Daśā, Antardaśā, Transit Illumination).md
+| | |____The Pancha Mahāpuruṣa Yogas
+| | | |____A. Comparative Treatise - The Five Mahāpuruṣa Yogas.md
+| | | |____Śaśa Yoga (शश योग, śaśa yoga).md
+| | | |____B. Mahāpuruṣa Codex - Closing Invocation.md
+| | | |____Ruchaka Yoga (रुचक योग, rucaka yoga).md
+| | | |____Mālavya Yoga (मालव्य योग, mālavya yoga).md
+| | | |____Haṁsa Yoga (हंस योग, haṁsa yoga).md
+| | | |____Bhadra Yoga (भद्र योग, bhadra yoga).md
